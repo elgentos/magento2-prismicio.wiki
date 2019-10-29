@@ -3,7 +3,7 @@
 Add the following to your `.vcl` file in `sub vcl_recv {}` to use [Prismic Preview](https://user-guides.prismic.io/en/articles/781294-how-to-set-up-a-preview) with Varnish;
 
 ```
-    if (req.http.Cookie ~ "io.prismic.previewSession") {
+    if (req.http.Cookie ~ "io.prismic.preview") {
         return (pass);
     }
 ```
