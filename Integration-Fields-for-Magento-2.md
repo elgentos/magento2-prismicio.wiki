@@ -81,7 +81,7 @@ class Products implements HttpGetActionInterface
         $productCollection->setPageSize(50);
         $productCollection->setCurPage($this->request->getParam('page'));
 
-        $results = array_map(function ($product) {
+        $results = array_values(array_map(function ($product) {
             return [
                 'id' => $product->getId(),
                 'title' => $product->getName(),
@@ -90,7 +90,7 @@ class Products implements HttpGetActionInterface
                 'last_update' => date('U', strtotime($product->getUpdatedAt())),
                 'blob' => $product->getData()
             ];
-        }, $productCollection->getItems());
+        }, $productCollection->getItems()));
 
         $jsonResult = $this->jsonFactory->create();
         $jsonResult->setData([
