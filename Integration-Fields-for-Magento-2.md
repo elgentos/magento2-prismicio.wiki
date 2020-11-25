@@ -1,3 +1,5 @@
+# UPDATE: this feature is now merged into the master branch, see release 1.3.0.
+
 Here's a controller you could add to a custom extension and change per your liking;
 
 ```php
