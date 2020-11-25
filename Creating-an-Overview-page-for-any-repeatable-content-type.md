@@ -1,0 +1,1 @@
+See https://github.com/elgentos/magento2-prismicio/issues/37#issue-746626543
