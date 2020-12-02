@@ -8,5 +8,3 @@ You can set the date format and whether or not to show the time in the Dom\Date 
     </arguments>
 </block>
 ```
-
-The value for the format is a constant from [\IntlDateFormatter](https://www.php.net/manual/en/class.intldateformatter.php). The value for `showTime` will be cast to an int, so the string `false` will actually be cast to bool `true`.
