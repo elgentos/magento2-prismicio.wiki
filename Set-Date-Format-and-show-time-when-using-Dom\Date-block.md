@@ -2,14 +2,10 @@ You can set the date format and whether or not to show the time in the Dom\Date 
 
 ```xml
 <block class="Elgentos\PrismicIO\Block\Dom\Date" template="data.datetime">
-    <action method="setData">
-        <argument name="name" xsi:type="string">format</argument>
-        <argument name="value" xsi:type="string">3</argument>
-    </action>
-    <action method="setData">
-        <argument name="name" xsi:type="string">showTime</argument>
-        <argument name="value" xsi:type="string">1</argument>
-    </action>
+    <arguments>
+        <argument name="showTime" xsi:type="boolean">true</argument>
+        <argument name="format" xsi:type="number">3</argument>
+    </arguments>
 </block>
 ```
 
