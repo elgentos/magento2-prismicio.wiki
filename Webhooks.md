@@ -15,4 +15,4 @@ After publishing a document in Prismic it is sometimes desirable to flush the ca
 ![image](https://user-images.githubusercontent.com/2726055/176903082-a27d84a3-9cf5-4184-a7ca-200ee76cea47.png)
 
 The webhook is: https://your-url.com/prismicio/webhook/cache and you can configure the webhook like:
-![image](https://user-images.githubusercontent.com/2726055/176902216-b1b0e431-7084-4e20-bd6c-285faa4de543.png)
+![image](https://user-images.githubusercontent.com/2726055/176903252-9f31d718-22e3-4ca1-9b72-ca8195aba329.png)
