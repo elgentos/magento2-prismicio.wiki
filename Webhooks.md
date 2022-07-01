@@ -11,3 +11,8 @@ In Magento you can find the settings under Store -> Configuration -> Elgentos ->
 ![image](https://user-images.githubusercontent.com/2726055/176640955-93a21e63-b905-45b6-b3cc-3419953cbe59.png)
 
 # Setting up a webhook to automatically flush the full_page cache for documents
+After publishing a document in Prismic it is sometimes desirable to flush the cache. Keep in mind a cache flush is slowing down the site for a bit. So it's best practice to only publish documents if you are finished and not on every change. In magento you can select the documents for a cache flush.
+![image](https://user-images.githubusercontent.com/2726055/176903082-a27d84a3-9cf5-4184-a7ca-200ee76cea47.png)
+
+The webhook is: https://your-url.com/prismicio/webhook/cache and you can configure the webhook like:
+![image](https://user-images.githubusercontent.com/2726055/176902216-b1b0e431-7084-4e20-bd6c-285faa4de543.png)
