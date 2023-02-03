@@ -1,6 +1,6 @@
 # Using Prismic Preview Mode
 
-Configure the Settings > Previews section in Prismic like this:
+Configure the Settings > Previews section in Prismic and set the preview route to `/prismicio/preview`, like this:
 
 ![image](https://user-images.githubusercontent.com/431360/216628957-e621cc73-cb02-4c4b-b52f-99e5219dbd99.png)
 
